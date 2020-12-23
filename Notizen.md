@@ -13,3 +13,4 @@
   * composer.json:
     * type: cocnta-bundle
     * bitte nur modernes PHP ab PHP7 verwenden
+  * src/Ressources/public => Dateien sind über den /web-Ordner online erreichbar (Bilder, JS, CSS etc)
