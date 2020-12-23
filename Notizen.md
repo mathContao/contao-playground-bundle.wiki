@@ -10,3 +10,6 @@
     * src/(Element, Module, Eventistener, Util....)/....php
   * entfallen (im Vergleich zu Contao 3):
     * autoload.php, autoload.ini
+  * composer.json:
+    * type: cocnta-bundle
+    * bitte nur modernes PHP ab PHP7 verwenden
