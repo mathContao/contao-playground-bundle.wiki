@@ -14,3 +14,5 @@
     * type: cocnta-bundle
     * bitte nur modernes PHP ab PHP7 verwenden
   * src/Ressources/public => Dateien sind über den /web-Ordner online erreichbar (Bilder, JS, CSS etc)
+  * src/Ressources/config => Symfony Configuration (u.a. services)
+  * src/Ressources/views => Templates für Twig (ersetzt langfristig die Contao-Templates)
