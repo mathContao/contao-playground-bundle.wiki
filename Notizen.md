@@ -15,7 +15,8 @@
     * bitte nur modernes PHP ab PHP7 verwenden
   * src/Ressources/public => Dateien sind über den /web-Ordner online erreichbar (Bilder, JS, CSS etc)
   * src/Ressources/config => Symfony Configuration (u.a. services)
-  * src/Ressources/views => Templates für Twig (ersetzt langfristig die Contao-Templates)
+  * src/Ressources/views => Templates für Twig (ersetzt langfristig die Contao-Templates). 
+  * src/Ressources/contao/templates => Templates für .html5 Templates
   * src/Ressources/contao => war vorher (bis Contao 3) unter system/modules/xy (config, DCA usw). system/modules/xy ist depricated.
 * Video David Greminger - Contao 4 Extension Development - Contao Konferenz 2016: https://www.youtube.com/watch?v=hrFnud6CtLg
   * Beschreibt in 5:00ff die verschiedenen Namen-Vorgaben und Verzeichnisstruktur
