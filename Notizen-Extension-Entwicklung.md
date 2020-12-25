@@ -1,4 +1,5 @@
 * Allgemeine Dokumentation: https://docs.contao.org/dev/getting-started/extension/
+* umfangreiche Linksammlung: https://github.com/netzarbeiter/awesome-contao
 * Rumpf-Datei-Strukturen anlegen (sehr hilfreich): https://github.com/markocupic/contao-bundle-creator-bundle
 * Video Christian Schiffler - Extension from scratch in Contao 4 - Contao Nordtag 2017: https://www.youtube.com/watch?v=34R7buoM_cc
   * Mindestens diese Dateien sind notwendig:
