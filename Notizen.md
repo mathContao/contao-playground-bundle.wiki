@@ -20,3 +20,5 @@
   * src/Ressources/contao => war vorher (bis Contao 3) unter system/modules/xy (config, DCA usw). system/modules/xy ist depricated.
 * Video David Greminger - Contao 4 Extension Development - Contao Konferenz 2016: https://www.youtube.com/watch?v=hrFnud6CtLg
   * Beschreibt in 5:00ff die verschiedenen Namen-Vorgaben und Verzeichnisstruktur
+* Video Leo Feyer - Erweiterungen für Contao 4 – Contao Konferenz 2018: https://www.youtube.com/watch?v=VzDYjEd7OyQ
+  * ab 23:17: Backend-Modul mit eigenen Template als Symphony
