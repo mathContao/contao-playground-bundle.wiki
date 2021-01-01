@@ -26,3 +26,4 @@
   * ab 23:17: Backend-Modul mit eigenen Template als Symphony
   * umfangreiches Tutorial zum Skeleton Bundle: https://gist.github.com/joergmoldenhauer/90fa0c9c6af2c7a36bdbc2d039095142
 * Veröffentlichung im Contao Manager (Packagist -> Contao Manager): siehe Durchlaufzeitpunkt der Action: https://github.com/contao/package-metadata/actions
+* Bild + Beschreibung im Contao Manager anpassen/schöner machen: https://github.com/contao/package-metadata/blob/main/docs/de/README.md
