@@ -1,6 +1,7 @@
 * Allgemeine Dokumentation: https://docs.contao.org/dev/getting-started/extension/
 * umfangreiche Linksammlung: https://github.com/netzarbeiter/awesome-contao
 * Rumpf-Datei-Strukturen anlegen (sehr hilfreich): https://github.com/markocupic/contao-bundle-creator-bundle
+* Contao Hello World Bundle Tutorial (Deutsch, sehr umfangreich): https://gist.github.com/joergmoldenhauer/90fa0c9c6af2c7a36bdbc2d039095142
 * Video Christian Schiffler - Extension from scratch in Contao 4 - Contao Nordtag 2017: https://www.youtube.com/watch?v=34R7buoM_cc
   * Mindestens diese Dateien sind notwendig:
     * composer.json
