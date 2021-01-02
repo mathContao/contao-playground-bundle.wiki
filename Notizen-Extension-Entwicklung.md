@@ -1,7 +1,19 @@
+## Allgemein:
+
 * Allgemeine Dokumentation: https://docs.contao.org/dev/getting-started/extension/
 * umfangreiche Linksammlung: https://github.com/netzarbeiter/awesome-contao
+
+## Grundgerüst
+
 * Rumpf-Datei-Strukturen anlegen (sehr hilfreich): https://github.com/markocupic/contao-bundle-creator-bundle
 * Contao Hello World Bundle Tutorial (Deutsch, sehr umfangreich): https://gist.github.com/joergmoldenhauer/90fa0c9c6af2c7a36bdbc2d039095142
+
+## Composer
+
+* composer.json verstehen: https://www.marcosimbuerger.ch/tech-blog/composer-verstehen-teil-3-composer-json.html
+
+## Videos
+
 * Video Christian Schiffler - Extension from scratch in Contao 4 - Contao Nordtag 2017: https://www.youtube.com/watch?v=34R7buoM_cc
   * Mindestens diese Dateien sind notwendig:
     * composer.json
@@ -25,5 +37,8 @@
 * Video Leo Feyer - Erweiterungen für Contao 4 – Contao Konferenz 2018: https://www.youtube.com/watch?v=VzDYjEd7OyQ
   * ab 23:17: Backend-Modul mit eigenen Template als Symphony
   * umfangreiches Tutorial zum Skeleton Bundle: https://gist.github.com/joergmoldenhauer/90fa0c9c6af2c7a36bdbc2d039095142
+
+## weitere Dokumentation
+
 * Veröffentlichung im Contao Manager (Packagist -> Contao Manager): siehe Durchlaufzeitpunkt der Action: https://github.com/contao/package-metadata/actions
 * Bild + Beschreibung im Contao Manager anpassen/schöner machen: https://github.com/contao/package-metadata/blob/main/docs/de/README.md
